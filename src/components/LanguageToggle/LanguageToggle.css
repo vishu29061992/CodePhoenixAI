@@ -1,0 +1,57 @@
+.language-toggles {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.toggle-group {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.toggle-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #9CA3AF;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.toggle-buttons {
+  display: flex;
+  flex-direction: row;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #374151;
+}
+
+.toggle-btn {
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  background-color: #1F2937;
+  color: #6B7280;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.toggle-btn:hover:not(.active-purple):not(.active-cyan) {
+  background-color: #374151;
+  color: #D1D5DB;
+}
+
+.active-purple {
+  background-color: #7C3AED;
+  color: #FFFFFF;
+}
+
+.active-cyan {
+  background-color: #06B6D4;
+  color: #111827;
+}

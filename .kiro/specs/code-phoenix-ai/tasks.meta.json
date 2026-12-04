@@ -1,0 +1,341 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Install dependencies and configure Vitest": [
+      {
+        "executionId": "0578ce1f-aa73-45a1-82c6-071c1b1f6f07",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796235343873
+      },
+      {
+        "executionId": "0578ce1f-aa73-45a1-82c6-071c1b1f6f07",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796235609163
+      }
+    ],
+    "2. Define shared TypeScript types": [
+      {
+        "executionId": "0578ce1f-aa73-45a1-82c6-071c1b1f6f07",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796235614397
+      },
+      {
+        "executionId": "0578ce1f-aa73-45a1-82c6-071c1b1f6f07",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796235678228
+      }
+    ],
+    "3. Implement the Rule Engine catalogs": [
+      {
+        "executionId": "0578ce1f-aa73-45a1-82c6-071c1b1f6f07",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796235690601
+      },
+      {
+        "executionId": "cf8ed3b3-d023-468c-a53b-ecd3d7cfbfdf",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796289615851
+      }
+    ],
+    "4. Implement Phoenix Score calculator": [
+      {
+        "executionId": "0578ce1f-aa73-45a1-82c6-071c1b1f6f07",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796235694453
+      },
+      {
+        "executionId": "cf8ed3b3-d023-468c-a53b-ecd3d7cfbfdf",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796289741474
+      }
+    ],
+    "5. Implement Bug Detector": [
+      {
+        "executionId": "cf8ed3b3-d023-468c-a53b-ecd3d7cfbfdf",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796289746259
+      },
+      {
+        "executionId": "cf8ed3b3-d023-468c-a53b-ecd3d7cfbfdf",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796291614858
+      }
+    ],
+    "6. Implement Modernizer": [
+      {
+        "executionId": "cf8ed3b3-d023-468c-a53b-ecd3d7cfbfdf",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796289769184
+      },
+      {
+        "executionId": "cf8ed3b3-d023-468c-a53b-ecd3d7cfbfdf",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796291616810
+      }
+    ],
+    "7. Checkpoint — engine core complete": [
+      {
+        "executionId": "cf8ed3b3-d023-468c-a53b-ecd3d7cfbfdf",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796291620747
+      },
+      {
+        "executionId": "cf8ed3b3-d023-468c-a53b-ecd3d7cfbfdf",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796291704645
+      }
+    ],
+    "8. Implement Diff Builder": [
+      {
+        "executionId": "db54fa80-2ac9-4d97-8ed4-7a5c0b7891e0",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796291998661
+      },
+      {
+        "executionId": "db54fa80-2ac9-4d97-8ed4-7a5c0b7891e0",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796292512906
+      }
+    ],
+    "9. Implement Test Generator": [
+      {
+        "executionId": "db54fa80-2ac9-4d97-8ed4-7a5c0b7891e0",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796292002175
+      },
+      {
+        "executionId": "db54fa80-2ac9-4d97-8ed4-7a5c0b7891e0",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796292513443
+      }
+    ],
+    "10. Implement Rule Engine orchestrator": [
+      {
+        "executionId": "db54fa80-2ac9-4d97-8ed4-7a5c0b7891e0",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796292518072
+      },
+      {
+        "executionId": "db54fa80-2ac9-4d97-8ed4-7a5c0b7891e0",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293047229
+      }
+    ],
+    "3.1 Write property tests for rule catalog completeness": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293352653
+      }
+    ],
+    "4.1 Write property tests for score computation": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293353186
+      }
+    ],
+    "5.1 Write property tests for Bug Detector": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293353541
+      }
+    ],
+    "6.1 Write property tests for Modernizer": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293353927
+      }
+    ],
+    "8.1 Write unit tests for Diff Builder": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293354661
+      }
+    ],
+    "9.1 Write property tests for Test Generator": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293381068
+      }
+    ],
+    "10.1 Write property tests for Rule Engine output labels": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293384510
+      }
+    ],
+    "11. Implement `useMonacoFallback` hook": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293391414
+      },
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293652008
+      }
+    ],
+    "12. Implement `useAnalysis` hook": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293395109
+      },
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293652514
+      }
+    ],
+    "11.1 Write unit test for Monaco fallback": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293653050
+      }
+    ],
+    "13. Implement CodeEditor component": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293659789
+      },
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296018595
+      }
+    ],
+    "14. Implement LanguageToggle component": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293663866
+      },
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296020047
+      }
+    ],
+    "15. Implement PhoenixScoreCard component": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293665664
+      },
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296020661
+      }
+    ],
+    "16. Implement BugDetectorPanel component": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293666087
+      },
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296021565
+      }
+    ],
+    "17. Implement ModernizerPanel component": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796293666484
+      },
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296022441
+      }
+    ],
+    "13.1 Write unit tests for CodeEditor": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296027865
+      }
+    ],
+    "18. Implement DiffViewer component": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296028791
+      },
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296580371
+      }
+    ],
+    "19. Implement TestGeneratorPanel component": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296029385
+      },
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296580937
+      }
+    ],
+    "20. Implement ExplanationPanel component": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296029852
+      },
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296581680
+      }
+    ],
+    "21. Implement DownloadManager component": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296030768
+      },
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296582458
+      }
+    ],
+    "18.1 Write unit tests for DiffViewer": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296583380
+      }
+    ],
+    "20.1 Write unit tests for ExplanationPanel": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296583869
+      }
+    ],
+    "21.1 Write unit tests for DownloadManager": [
+      {
+        "executionId": "fec0dd8a-370c-47a9-85a5-19556b3c0943",
+        "chatSessionId": "sess_c57440ba-bfe4-475a-b752-589b1326540d",
+        "timestamp": 1796296584364
+      }
+    ]
+  }
+}

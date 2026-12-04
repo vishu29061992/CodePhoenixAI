@@ -1,0 +1,48 @@
+@import '../shared.css';
+
+.diff-viewer {
+  background: var(--color-surface, #1A1A24);
+  border: 1px solid var(--color-border, #2A2A3A);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.diff-container {
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-size: 13px;
+  overflow-x: auto;
+}
+
+.diff-line {
+  display: flex;
+  align-items: flex-start;
+  padding: 2px 8px;
+  line-height: 1.6;
+}
+
+.diff-line--unchanged {
+  background: transparent;
+  color: var(--color-text-muted, #94A3B8);
+}
+
+.diff-line--added {
+  background: rgba(16, 185, 129, 0.15);
+  color: #6EE7B7;
+}
+
+.diff-line--removed {
+  background: rgba(239, 68, 68, 0.15);
+  color: #FCA5A5;
+}
+
+.diff-prefix {
+  min-width: 16px;
+  user-select: none;
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+.diff-content {
+  white-space: pre-wrap;
+  word-break: break-all;
+}

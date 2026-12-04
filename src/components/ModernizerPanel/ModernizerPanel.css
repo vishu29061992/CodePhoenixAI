@@ -1,0 +1,36 @@
+@import '../shared.css';
+
+/* ModernizerPanel — before/after comparison grid */
+
+.mod-comparison {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.mod-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.mod-before .mod-label {
+  color: #EF4444;
+}
+
+.mod-after .mod-label {
+  color: #10B981;
+}
+
+.mod-snippet-before {
+  background: rgba(239, 68, 68, 0.1);
+  color: #FCA5A5;
+}
+
+.mod-snippet-after {
+  background: rgba(16, 185, 129, 0.1);
+  color: #6EE7B7;
+}

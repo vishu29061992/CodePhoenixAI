@@ -1,0 +1,105 @@
+/* PhoenixScoreCard */
+
+.score-card {
+  background: #1A1A24;
+  border: 1px solid #2A2A3A;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: #E2E8F0;
+}
+
+/* Header */
+
+.score-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.score-card-header h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #E2E8F0;
+}
+
+.rule-based-badge {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: #94A3B8;
+  background: #2A2A3A;
+  border: 1px solid #3A3A4A;
+  border-radius: 4px;
+  padding: 2px 8px;
+  white-space: nowrap;
+}
+
+/* Body (ring + label) */
+
+.score-card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.score-label-badge {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+/* Deductions */
+
+.score-deductions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.score-deductions h4 {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #94A3B8;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.score-deductions ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.deduction-item {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: #94A3B8;
+}
+
+.deduction-points {
+  color: #EF4444;
+  font-weight: 600;
+  white-space: nowrap;
+  min-width: 56px;
+}
+
+.deduction-reason {
+  color: #94A3B8;
+}
+
+.no-deductions {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #10B981;
+}
