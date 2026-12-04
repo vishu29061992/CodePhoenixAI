@@ -252,11 +252,11 @@ All findings and generated code require human review.
 
 // Start server
 
-app.listen(PORT, '127.0.0.1', () => {
-  console.log('================================');
-  console.log('CODE PHOENIX AI ENGINE ONLINE');
-  console.log(`http://127.0.0.1:${PORT}`);
-  console.log(`AI Model: ${MODEL}`);
-  console.log('Google Gemini configured');
-  console.log('================================');
-});
+if (!process.env.VERCEL) {
+  app.listen(PORT, '127.0.0.1', () => {
+    console.log('CODE PHOENIX AI ENGINE ONLINE');
+    console.log(`http://127.0.0.1:${PORT}`);
+  });
+}
+
+export default app;

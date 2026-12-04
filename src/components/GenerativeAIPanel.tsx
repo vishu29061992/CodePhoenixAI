@@ -91,7 +91,7 @@ export function GenerativeAIPanel({
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:3001/api/ai/analyze',
+        '/api/ai/analyze',
         {
           method: 'POST',
           headers: {
